@@ -4,6 +4,6 @@
 *.tfstate.*
 terraform.tfvars.json
 crash.log
-*.tfvars
+terraform.tfvars
 id_ed25519
 id_ed25519.pub
